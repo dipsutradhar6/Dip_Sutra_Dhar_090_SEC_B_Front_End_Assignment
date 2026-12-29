@@ -845,7 +845,7 @@ p {
   margin: 0;
   font-size: 0.875rem;
 }
-.footer-bottom a.credit {
+.footer-bottom .credit {
   color: #d45532;
 }
 .page-intro {
@@ -981,6 +981,9 @@ p {
 .editorial-meta span + span {
   padding-left: 18px;
   border-left: 1px solid var(--line);
+}
+.sidebar .healthy-banner {
+  height: auto;
 }
 .sidebar h2 {
   font-size: 2rem;
