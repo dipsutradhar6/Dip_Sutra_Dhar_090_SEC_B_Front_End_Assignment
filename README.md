@@ -1,16 +1,4 @@
-# Foodieland — ID 90
-
-Responsive frontend based on the EVEN Foodieland design supplied with the assignment.
-
-## Run in VS Code
-
-1. Extract the ZIP.
-2. Open the `Foodieland_ID90` folder in VS Code.
-3. Right-click `index.html` and select **Open with Live Server**. Install the recommended Live Server extension if needed.
-
-You can also double-click `index.html` to open the website directly. All images, fonts, Bootstrap CSS and Bootstrap JavaScript are included locally. No npm commands, build step, account or API key is needed.
-
-Live Server is recommended for consistent saved recipes and checklist storage across different pages. Browsers handle storage for directly opened local files differently.
+# Dip_Sutra_Dhar_090_SEC_B_Front_End_Assignment
 
 ## Main pages
 
