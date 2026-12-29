@@ -27,28 +27,4 @@ The project contains 29 HTML pages in total, including 18 complete recipe pages 
 - Form validation and downloadable contact messages.
 - Keyboard navigation, visible focus styles and reduced-motion support
 
-## Files
-
-```text
-Foodieland_ID90/
-  index.html
-  recipes.html
-  recipe.html
-  recipe-*.html
-  blog.html
-  blog-post.html
-  article-*.html
-  contact.html
-  about.html
-  assets/
-    css/style.css
-    js/main.js
-    images/
-    fonts/
-    vendor/
-  .vscode/
-  README.md
-  ATTRIBUTION.txt
-```
-
 
