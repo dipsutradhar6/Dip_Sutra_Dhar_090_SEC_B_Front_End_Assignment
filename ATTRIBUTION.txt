@@ -1,0 +1,17 @@
+Design: Foodieland, Cooking Template by Flowbase.co (Community).
+Source: EVEN assignment Figma and PDF files supplied by the user.
+Design source: https://www.flowbase.co/
+
+Photographs, category illustrations and chef images were extracted from the supplied Figma file for this assignment. They retain the rights and usage terms of their original owners. This project does not relicense those assets.
+
+Bootstrap 5.3.9: https://getbootstrap.com/
+MIT licence: assets/vendor/LICENSE-bootstrap.txt
+The original minified distribution has been bundled locally. Source map references and source comments were removed; the copyright and licence notice are preserved in the included licence file.
+
+Inter: https://fonts.google.com/specimen/Inter
+Licence: assets/fonts/LICENSE-inter.txt
+
+Lobster: https://fonts.google.com/specimen/Lobster
+Licence: assets/fonts/LICENSE-lobster.txt
+
+Recipe descriptions and article copy were written for this frontend implementation. They do not represent reviews, testimonials or statements from named individuals.

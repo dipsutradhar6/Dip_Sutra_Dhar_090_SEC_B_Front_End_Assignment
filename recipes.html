@@ -1,0 +1,1277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Browse, search and save simple Foodieland recipes."
+    />
+    <meta name="theme-color" content="#e7fafe" />
+    <title>All recipes | Foodieland</title>
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="assets/fonts/Inter.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="assets/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/vendor/bootstrap.bundle.min.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a
+    ><svg
+      class="svg-defs"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <defs>
+        <symbol id="i-timer" viewBox="0 0 24 24">
+          <path
+            d="M9 1h6v2H9zM17.5 4.6 19 3l2 2-1.6 1.6A9 9 0 1 1 12 3.8c2.1 0 4 .7 5.5 1.8ZM11 7v6h5v-2h-3V7z"
+          />
+        </symbol>
+        <symbol id="i-cutlery" viewBox="0 0 24 24">
+          <path
+            d="M4 2h1v6h1V2h1v6h1V2h1v7c0 1.7-.8 2.7-2 3v10H5V12c-1.2-.3-2-1.3-2-3V2h1Zm12 0h3v20h-2V13h-3V9c0-3 .7-5.5 2-7Z"
+          />
+        </symbol>
+        <symbol id="i-heart" viewBox="0 0 24 24">
+          <path d="M12 21 3.4 12.6C-3.2 6 6.8-2 12 5c5.2-7 15.2 1 8.6 7.6Z" />
+        </symbol>
+        <symbol id="i-instagram" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="18" height="18" rx="5" />
+          <circle cx="12" cy="12" r="4" />
+          <path d="M17.6 6.4h.01" />
+        </symbol>
+        <symbol id="i-facebook" viewBox="0 0 24 24">
+          <path
+            d="M15 22v-9h3l.5-4H15V6.5c0-1.1.3-1.5 1.7-1.5H19V1.4A25 25 0 0 0 15.7 1C12.4 1 11 3 11 6v3H8v4h3v9z"
+          />
+        </symbol>
+        <symbol id="i-twitter" viewBox="0 0 24 24">
+          <path
+            d="M22 5.8a8 8 0 0 1-2.4.7 4.1 4.1 0 0 0 1.8-2.3 8 8 0 0 1-2.6 1 4.1 4.1 0 0 0-7 3.7A11.7 11.7 0 0 1 3.3 4.5a4.1 4.1 0 0 0 1.2 5.4 4 4 0 0 1-1.9-.5c0 2 1.4 3.7 3.3 4a4 4 0 0 1-1.9.1c.5 1.7 2 2.9 3.9 2.9A8.2 8.2 0 0 1 2 18a11.6 11.6 0 0 0 17.8-9.8v-.5A8.3 8.3 0 0 0 22 5.8Z"
+          />
+        </symbol>
+        <symbol id="i-print" viewBox="0 0 24 24">
+          <path d="M6 9V3h12v6M6 18H3V9h18v9h-3M6 14h12v7H6zM17 12h1" />
+        </symbol>
+        <symbol id="i-share" viewBox="0 0 24 24">
+          <path d="M12 16V3m-5 5 5-5 5 5M5 12v9h14v-9" />
+        </symbol>
+        <symbol id="i-book" viewBox="0 0 24 24">
+          <path
+            d="M12 5c-3-2-7-2-10-1v15c3-1 7-1 10 1 3-2 7-2 10-1V4c-3-1-7-1-10 1Zm0 0v15"
+          />
+        </symbol>
+        <symbol id="i-comment" viewBox="0 0 24 24">
+          <path
+            d="M21 11.5a9 9 0 0 1-9 9 10 10 0 0 1-4-.8L3 21l1.3-4.9A9 9 0 1 1 21 11.5Z"
+          />
+        </symbol>
+        <symbol id="i-send" viewBox="0 0 24 24">
+          <path d="m22 2-7 20-4-9L2 9 22 2ZM11 13 22 2" />
+        </symbol>
+        <symbol id="i-bookmark" viewBox="0 0 24 24">
+          <path d="M5 3h14v19l-7-5-7 5V3Z" />
+        </symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24">
+          <path d="M3 6h18M3 12h18M3 18h18" />
+        </symbol>
+        <symbol id="i-check" viewBox="0 0 24 24">
+          <path d="m5 12 4 4L19 6" />
+        </symbol>
+      </defs>
+    </svg>
+    <header class="site-header">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+          <a class="brand" href="index.html" aria-label="Foodieland home"
+            >Foodieland<span>.</span></a
+          ><button
+            class="navbar-toggler ms-auto"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <svg class="icon line" aria-hidden="true">
+              <use href="#i-menu"></use>
+            </svg>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  href="recipes.html"
+                  aria-current="page"
+                  >Recipes</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="blog.html">Blog</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About us</a>
+              </li>
+            </ul>
+            <div class="social-links">
+              <a
+                href="https://www.facebook.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open Facebook"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-facebook"></use></svg></a
+              ><a
+                href="https://twitter.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open Twitter"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-twitter"></use></svg></a
+              ><a
+                href="https://www.instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open Instagram"
+                ><svg class="icon line" aria-hidden="true">
+                  <use href="#i-instagram"></use></svg
+              ></a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <div class="container">
+        <section class="page-intro">
+          <h1>Find your next favourite recipe</h1>
+          <p>
+            Browse easy everyday meals, fresh bowls and sweet treats. Search for
+            an ingredient, explore a category or come back to the recipes you
+            saved.
+          </p>
+          <form class="search-form" data-recipe-search role="search">
+            <label class="visually-hidden" for="recipe-search"
+              >Search recipes</label
+            ><input
+              type="search"
+              id="recipe-search"
+              name="q"
+              placeholder="Search a recipe or ingredient…"
+              autocomplete="off"
+            /><button class="btn btn-dark" type="submit">Search</button>
+          </form>
+        </section>
+        <section aria-label="Recipe collection">
+          <div class="recipe-filters">
+            <button
+              type="button"
+              class="filter-btn"
+              data-category-filter="all"
+              aria-pressed="true"
+            >
+              All recipes</button
+            ><button
+              type="button"
+              class="filter-btn"
+              data-category-filter="breakfast"
+              aria-pressed="false"
+            >
+              Breakfast</button
+            ><button
+              type="button"
+              class="filter-btn"
+              data-category-filter="healthy"
+              aria-pressed="false"
+            >
+              Healthy</button
+            ><button
+              type="button"
+              class="filter-btn"
+              data-category-filter="meat"
+              aria-pressed="false"
+            >
+              Meat</button
+            ><button
+              type="button"
+              class="filter-btn"
+              data-category-filter="lunch"
+              aria-pressed="false"
+            >
+              Lunch</button
+            ><button
+              type="button"
+              class="filter-btn"
+              data-category-filter="dessert"
+              aria-pressed="false"
+            >
+              Dessert</button
+            ><button
+              type="button"
+              class="filter-btn"
+              data-category-filter="chocolate"
+              aria-pressed="false"
+            >
+              Chocolate
+            </button>
+          </div>
+          <div class="collection-status">
+            <p data-recipe-count role="status">18 recipes to explore</p>
+            <button
+              type="button"
+              class="btn-outline"
+              data-saved-filter
+              aria-pressed="false"
+            >
+              Saved recipes <span data-saved-count>0</span>
+            </button>
+          </div>
+          <div class="row recipe-grid" data-recipe-results>
+            <div
+              class="col-12 col-sm-6 col-lg-4"
+              data-recipe-card
+              data-recipe-id="wings"
+              data-category="meat"
+              data-search="spicy delicious chicken wings chicken meat kg chicken wings tbsp neutral oil tsp smoked paprika tsp salt tsp black pepper tbsp chilli sauce tbsp honey tbsp lime juice tsp soy sauce"
+            >
+              <article class="recipe-card">
+                <a
+                  href="recipe-wings.html"
+                  class="card-photo"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img
+                    src="assets/images/hero-wings.webp"
+                    alt="Spicy delicious chicken wings"
+                    class=""
+                    loading="lazy"
+                    decoding="async" /></a
+                ><button
+                  class="favorite"
+                  type="button"
+                  data-favorite="wings"
+                  aria-pressed="false"
+                  aria-label="Save Spicy delicious chicken wings"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-heart"></use>
+                  </svg>
+                </button>
+                <h3>
+                  <a href="recipe-wings.html">Spicy delicious chicken wings</a>
+                </h3>
+                <div class="recipe-meta">
+                  <span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-timer"></use></svg
+                    >55 Minutes</span
+                  ><span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-cutlery"></use></svg
+                    >Chicken</span
+                  >
+                </div>
+              </article>
+            </div>
+            <div
+              class="col-12 col-sm-6 col-lg-4"
+              data-recipe-card
+              data-recipe-id="burger"
+              data-category="meat"
+              data-search="big and juicy wagyu beef cheeseburger beef meat g minced beef burger buns slices cheddar lettuce leaves tomato, sliced tsp salt tbsp mayonnaise tsp mustard"
+            >
+              <article class="recipe-card">
+                <a
+                  href="recipe-burger.html"
+                  class="card-photo"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img
+                    src="assets/images/burger.webp"
+                    alt="Big and juicy wagyu beef cheeseburger"
+                    class=""
+                    loading="lazy"
+                    decoding="async" /></a
+                ><button
+                  class="favorite"
+                  type="button"
+                  data-favorite="burger"
+                  aria-pressed="false"
+                  aria-label="Save Big and juicy wagyu beef cheeseburger"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-heart"></use>
+                  </svg>
+                </button>
+                <h3>
+                  <a href="recipe-burger.html"
+                    >Big and juicy wagyu beef cheeseburger</a
+                  >
+                </h3>
+                <div class="recipe-meta">
+                  <span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-timer"></use></svg
+                    >30 Minutes</span
+                  ><span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-cutlery"></use></svg
+                    >Beef</span
+                  >
+                </div>
+              </article>
+            </div>
+            <div
+              class="col-12 col-sm-6 col-lg-4"
+              data-recipe-card
+              data-recipe-id="salmon"
+              data-category="healthy"
+              data-search="fresh lime roasted salmon with ginger sauce fish healthy salmon fillets, about 150 g each tsp neutral oil lime tsp grated ginger tbsp soy sauce tsp honey tbsp water"
+            >
+              <article class="recipe-card">
+                <a
+                  href="recipe-salmon.html"
+                  class="card-photo"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img
+                    src="assets/images/salmon.webp"
+                    alt="Fresh lime roasted salmon with ginger sauce"
+                    class=""
+                    loading="lazy"
+                    decoding="async" /></a
+                ><button
+                  class="favorite"
+                  type="button"
+                  data-favorite="salmon"
+                  aria-pressed="false"
+                  aria-label="Save Fresh lime roasted salmon with ginger sauce"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-heart"></use>
+                  </svg>
+                </button>
+                <h3>
+                  <a href="recipe-salmon.html"
+                    >Fresh lime roasted salmon with ginger sauce</a
+                  >
+                </h3>
+                <div class="recipe-meta">
+                  <span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-timer"></use></svg
+                    >25 Minutes</span
+                  ><span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-cutlery"></use></svg
+                    >Fish</span
+                  >
+                </div>
+              </article>
+            </div>
+            <div
+              class="col-12 col-sm-6 col-lg-4"
+              data-recipe-card
+              data-recipe-id="pancakes"
+              data-category="breakfast"
+              data-search="oatmeal pancakes with honey syrup pancakes breakfast g rolled oats, blended into flour egg ml milk tsp baking powder tsp neutral oil tbsp honey g fresh fruit"
+            >
+              <article class="recipe-card">
+                <a
+                  href="recipe-pancakes.html"
+                  class="card-photo"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img
+                    src="assets/images/pancakes.webp"
+                    alt="Oatmeal pancakes with honey syrup"
+                    class=""
+                    loading="lazy"
+                    decoding="async" /></a
+                ><button
+                  class="favorite"
+                  type="button"
+                  data-favorite="pancakes"
+                  aria-pressed="false"
+                  aria-label="Save Oatmeal pancakes with honey syrup"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-heart"></use>
+                  </svg>
+                </button>
+                <h3>
+                  <a href="recipe-pancakes.html"
+                    >Oatmeal pancakes with honey syrup</a
+                  >
+                </h3>
+                <div class="recipe-meta">
+                  <span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-timer"></use></svg
+                    >25 Minutes</span
+                  ><span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-cutlery"></use></svg
+                    >Pancakes</span
+                  >
+                </div>
+              </article>
+            </div>
+            <div
+              class="col-12 col-sm-6 col-lg-4"
+              data-recipe-card
+              data-recipe-id="green-salad"
+              data-category="healthy"
+              data-search="fresh and healthy mixed vegetable salad salad healthy g mixed salad leaves g cooked sweetcorn cucumber, chopped tomato, chopped red onion, finely sliced tbsp olive oil tbsp lemon juice tsp mustard"
+            >
+              <article class="recipe-card">
+                <a
+                  href="recipe-green-salad.html"
+                  class="card-photo"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img
+                    src="assets/images/green-salad.webp"
+                    alt="Fresh and healthy mixed vegetable salad"
+                    class=""
+                    loading="lazy"
+                    decoding="async" /></a
+                ><button
+                  class="favorite"
+                  type="button"
+                  data-favorite="green-salad"
+                  aria-pressed="false"
+                  aria-label="Save Fresh and healthy mixed vegetable salad"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-heart"></use>
+                  </svg>
+                </button>
+                <h3>
+                  <a href="recipe-green-salad.html"
+                    >Fresh and healthy mixed vegetable salad</a
+                  >
+                </h3>
+                <div class="recipe-meta">
+                  <span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-timer"></use></svg
+                    >15 Minutes</span
+                  ><span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-cutlery"></use></svg
+                    >Salad</span
+                  >
+                </div>
+              </article>
+            </div>
+            <div
+              class="col-12 col-sm-6 col-lg-4"
+              data-recipe-card
+              data-recipe-id="meatballs"
+              data-category="meat"
+              data-search="chicken meatballs with creamy cheese inside chicken meat g minced chicken g breadcrumbs egg garlic clove, minced g cream cheese tbsp chopped parsley ml plain yoghurt tbsp lemon juice"
+            >
+              <article class="recipe-card">
+                <a
+                  href="recipe-meatballs.html"
+                  class="card-photo"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img
+                    src="assets/images/meatballs.webp"
+                    alt="Chicken meatballs with creamy cheese inside"
+                    class=""
+                    loading="lazy"
+                    decoding="async" /></a
+                ><button
+                  class="favorite"
+                  type="button"
+                  data-favorite="meatballs"
+                  aria-pressed="false"
+                  aria-label="Save Chicken meatballs with creamy cheese inside"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-heart"></use>
+                  </svg>
+                </button>
+                <h3>
+                  <a href="recipe-meatballs.html"
+                    >Chicken meatballs with creamy cheese inside</a
+                  >
+                </h3>
+                <div class="recipe-meta">
+                  <span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-timer"></use></svg
+                    >40 Minutes</span
+                  ><span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-cutlery"></use></svg
+                    >Chicken</span
+                  >
+                </div>
+              </article>
+            </div>
+            <div
+              class="col-12 col-sm-6 col-lg-4"
+              data-recipe-card
+              data-recipe-id="orange-pancakes"
+              data-category="dessert"
+              data-search="fruity pancakes with orange and blueberry sweet dessert g plain flour egg ml milk tsp baking powder orange, zested g blueberries tsp butter tbsp maple syrup"
+            >
+              <article class="recipe-card">
+                <a
+                  href="recipe-orange-pancakes.html"
+                  class="card-photo"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img
+                    src="assets/images/orange-pancakes.webp"
+                    alt="Fruity pancakes with orange and blueberry"
+                    class=""
+                    loading="lazy"
+                    decoding="async" /></a
+                ><button
+                  class="favorite"
+                  type="button"
+                  data-favorite="orange-pancakes"
+                  aria-pressed="false"
+                  aria-label="Save Fruity pancakes with orange and blueberry"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-heart"></use>
+                  </svg>
+                </button>
+                <h3>
+                  <a href="recipe-orange-pancakes.html"
+                    >Fruity pancakes with orange and blueberry</a
+                  >
+                </h3>
+                <div class="recipe-meta">
+                  <span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-timer"></use></svg
+                    >25 Minutes</span
+                  ><span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-cutlery"></use></svg
+                    >Sweet</span
+                  >
+                </div>
+              </article>
+            </div>
+            <div
+              class="col-12 col-sm-6 col-lg-4"
+              data-recipe-card
+              data-recipe-id="chicken-rice"
+              data-category="lunch"
+              data-search="the best easy one-pot chicken and rice chicken lunch small boneless chicken thighs g long-grain rice, rinsed ml chicken stock onion, diced garlic cloves, chopped tbsp neutral oil cucumber, sliced tbsp soy sauce tbsp lime juice"
+            >
+              <article class="recipe-card">
+                <a
+                  href="recipe-chicken-rice.html"
+                  class="card-photo"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img
+                    src="assets/images/chicken-rice.webp"
+                    alt="The best easy one-pot chicken and rice"
+                    class=""
+                    loading="lazy"
+                    decoding="async" /></a
+                ><button
+                  class="favorite"
+                  type="button"
+                  data-favorite="chicken-rice"
+                  aria-pressed="false"
+                  aria-label="Save The best easy one-pot chicken and rice"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-heart"></use>
+                  </svg>
+                </button>
+                <h3>
+                  <a href="recipe-chicken-rice.html"
+                    >The best easy one-pot chicken and rice</a
+                  >
+                </h3>
+                <div class="recipe-meta">
+                  <span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-timer"></use></svg
+                    >45 Minutes</span
+                  ><span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-cutlery"></use></svg
+                    >Chicken</span
+                  >
+                </div>
+              </article>
+            </div>
+            <div
+              class="col-12 col-sm-6 col-lg-4"
+              data-recipe-card
+              data-recipe-id="pasta"
+              data-category="lunch"
+              data-search="creamy chicken and tomato pasta pasta lunch g dried pasta g chicken breast, sliced g cherry tomatoes ml cream garlic clove, minced tbsp olive oil g grated parmesan"
+            >
+              <article class="recipe-card">
+                <a
+                  href="recipe-pasta.html"
+                  class="card-photo"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img
+                    src="assets/images/pasta.webp"
+                    alt="Creamy chicken and tomato pasta"
+                    class=""
+                    loading="lazy"
+                    decoding="async" /></a
+                ><button
+                  class="favorite"
+                  type="button"
+                  data-favorite="pasta"
+                  aria-pressed="false"
+                  aria-label="Save Creamy chicken and tomato pasta"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-heart"></use>
+                  </svg>
+                </button>
+                <h3>
+                  <a href="recipe-pasta.html"
+                    >Creamy chicken and tomato pasta</a
+                  >
+                </h3>
+                <div class="recipe-meta">
+                  <span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-timer"></use></svg
+                    >30 Minutes</span
+                  ><span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-cutlery"></use></svg
+                    >Pasta</span
+                  >
+                </div>
+              </article>
+            </div>
+            <div
+              class="col-12 col-sm-6 col-lg-4"
+              data-recipe-card
+              data-recipe-id="fruit-salad"
+              data-category="healthy"
+              data-search="mixed tropical fruit salad with a yoghurt bowl fruit healthy g plain yoghurt mango, peeled and diced g strawberries kiwi, peeled and sliced g blueberries tbsp rolled oats tsp lime juice"
+            >
+              <article class="recipe-card">
+                <a
+                  href="recipe-fruit-salad.html"
+                  class="card-photo"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img
+                    src="assets/images/fruit-salad.webp"
+                    alt="Mixed tropical fruit salad with a yoghurt bowl"
+                    class=""
+                    loading="lazy"
+                    decoding="async" /></a
+                ><button
+                  class="favorite"
+                  type="button"
+                  data-favorite="fruit-salad"
+                  aria-pressed="false"
+                  aria-label="Save Mixed tropical fruit salad with a yoghurt bowl"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-heart"></use>
+                  </svg>
+                </button>
+                <h3>
+                  <a href="recipe-fruit-salad.html"
+                    >Mixed tropical fruit salad with a yoghurt bowl</a
+                  >
+                </h3>
+                <div class="recipe-meta">
+                  <span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-timer"></use></svg
+                    >15 Minutes</span
+                  ><span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-cutlery"></use></svg
+                    >Fruit</span
+                  >
+                </div>
+              </article>
+            </div>
+            <div
+              class="col-12 col-sm-6 col-lg-4"
+              data-recipe-card
+              data-recipe-id="steak"
+              data-category="meat"
+              data-search="pan-seared steak with golden potatoes beef meat whole beef steaks, about 180 g each g potatoes, cut into wedges tbsp olive oil garlic clove tsp butter tsp salt"
+            >
+              <article class="recipe-card">
+                <a
+                  href="recipe-steak.html"
+                  class="card-photo"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img
+                    src="assets/images/steak.webp"
+                    alt="Pan-seared steak with golden potatoes"
+                    class=""
+                    loading="lazy"
+                    decoding="async" /></a
+                ><button
+                  class="favorite"
+                  type="button"
+                  data-favorite="steak"
+                  aria-pressed="false"
+                  aria-label="Save Pan-seared steak with golden potatoes"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-heart"></use>
+                  </svg>
+                </button>
+                <h3>
+                  <a href="recipe-steak.html"
+                    >Pan-seared steak with golden potatoes</a
+                  >
+                </h3>
+                <div class="recipe-meta">
+                  <span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-timer"></use></svg
+                    >45 Minutes</span
+                  ><span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-cutlery"></use></svg
+                    >Beef</span
+                  >
+                </div>
+              </article>
+            </div>
+            <div
+              class="col-12 col-sm-6 col-lg-4"
+              data-recipe-card
+              data-recipe-id="fried-rice"
+              data-category="healthy"
+              data-search="healthy japanese fried rice with asparagus rice healthy g cooked rice g asparagus, trimmed and chopped eggs spring onions, sliced garlic clove, minced tbsp neutral oil tbsp light soy sauce tsp sesame oil"
+            >
+              <article class="recipe-card">
+                <a
+                  href="recipe.html"
+                  class="card-photo"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img
+                    src="assets/images/fried-rice.webp"
+                    alt="Healthy Japanese fried rice with asparagus"
+                    class=""
+                    loading="lazy"
+                    decoding="async" /></a
+                ><button
+                  class="favorite"
+                  type="button"
+                  data-favorite="fried-rice"
+                  aria-pressed="false"
+                  aria-label="Save Healthy Japanese fried rice with asparagus"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-heart"></use>
+                  </svg>
+                </button>
+                <h3>
+                  <a href="recipe.html"
+                    >Healthy Japanese fried rice with asparagus</a
+                  >
+                </h3>
+                <div class="recipe-meta">
+                  <span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-timer"></use></svg
+                    >25 Minutes</span
+                  ><span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-cutlery"></use></svg
+                    >Rice</span
+                  >
+                </div>
+              </article>
+            </div>
+            <div
+              class="col-12 col-sm-6 col-lg-4"
+              data-recipe-card
+              data-recipe-id="wrap"
+              data-category="lunch"
+              data-search="cauliflower and walnut vegetarian wraps vegetarian lunch g cauliflower, finely chopped g walnuts, chopped large tortillas tomato, diced g lettuce tbsp olive oil tsp ground cumin tsp smoked paprika tbsp plain yoghurt tsp lime juice"
+            >
+              <article class="recipe-card">
+                <a
+                  href="recipe-wrap.html"
+                  class="card-photo"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img
+                    src="assets/images/wrap.webp"
+                    alt="Cauliflower and walnut vegetarian wraps"
+                    class=""
+                    loading="lazy"
+                    decoding="async" /></a
+                ><button
+                  class="favorite"
+                  type="button"
+                  data-favorite="wrap"
+                  aria-pressed="false"
+                  aria-label="Save Cauliflower and walnut vegetarian wraps"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-heart"></use>
+                  </svg>
+                </button>
+                <h3>
+                  <a href="recipe-wrap.html"
+                    >Cauliflower and walnut vegetarian wraps</a
+                  >
+                </h3>
+                <div class="recipe-meta">
+                  <span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-timer"></use></svg
+                    >35 Minutes</span
+                  ><span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-cutlery"></use></svg
+                    >Vegetarian</span
+                  >
+                </div>
+              </article>
+            </div>
+            <div
+              class="col-12 col-sm-6 col-lg-4"
+              data-recipe-card
+              data-recipe-id="rainbow-salad"
+              data-category="healthy"
+              data-search="rainbow chicken salad with mustard dressing chicken healthy g chicken breast g sweet potato, cut into thin wedges g salad leaves carrot, grated tbsp olive oil tbsp olive oil tbsp lemon juice tsp mustard tsp honey"
+            >
+              <article class="recipe-card">
+                <a
+                  href="recipe-rainbow-salad.html"
+                  class="card-photo"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img
+                    src="assets/images/rainbow-salad.webp"
+                    alt="Rainbow chicken salad with mustard dressing"
+                    class=""
+                    loading="lazy"
+                    decoding="async" /></a
+                ><button
+                  class="favorite"
+                  type="button"
+                  data-favorite="rainbow-salad"
+                  aria-pressed="false"
+                  aria-label="Save Rainbow chicken salad with mustard dressing"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-heart"></use>
+                  </svg>
+                </button>
+                <h3>
+                  <a href="recipe-rainbow-salad.html"
+                    >Rainbow chicken salad with mustard dressing</a
+                  >
+                </h3>
+                <div class="recipe-meta">
+                  <span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-timer"></use></svg
+                    >35 Minutes</span
+                  ><span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-cutlery"></use></svg
+                    >Chicken</span
+                  >
+                </div>
+              </article>
+            </div>
+            <div
+              class="col-12 col-sm-6 col-lg-4"
+              data-recipe-card
+              data-recipe-id="sandwich"
+              data-category="lunch"
+              data-search="barbecue sandwiches with egg and crisp vegetables sandwich lunch slices wholemeal bread eggs tomato, sliced g lettuce g grated cheddar tsp butter tbsp barbecue sauce"
+            >
+              <article class="recipe-card">
+                <a
+                  href="recipe-sandwich.html"
+                  class="card-photo"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img
+                    src="assets/images/sandwich.webp"
+                    alt="Barbecue sandwiches with egg and crisp vegetables"
+                    class=""
+                    loading="lazy"
+                    decoding="async" /></a
+                ><button
+                  class="favorite"
+                  type="button"
+                  data-favorite="sandwich"
+                  aria-pressed="false"
+                  aria-label="Save Barbecue sandwiches with egg and crisp vegetables"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-heart"></use>
+                  </svg>
+                </button>
+                <h3>
+                  <a href="recipe-sandwich.html"
+                    >Barbecue sandwiches with egg and crisp vegetables</a
+                  >
+                </h3>
+                <div class="recipe-meta">
+                  <span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-timer"></use></svg
+                    >20 Minutes</span
+                  ><span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-cutlery"></use></svg
+                    >Sandwich</span
+                  >
+                </div>
+              </article>
+            </div>
+            <div
+              class="col-12 col-sm-6 col-lg-4"
+              data-recipe-card
+              data-recipe-id="lettuce-wraps"
+              data-category="lunch"
+              data-search="firecracker seafood lettuce wraps seafood lunch g peeled prawns large lettuce leaves carrot, cut into thin strips red pepper, sliced garlic clove, minced tbsp neutral oil tbsp chilli sauce tbsp lime juice tsp soy sauce"
+            >
+              <article class="recipe-card">
+                <a
+                  href="recipe-lettuce-wraps.html"
+                  class="card-photo"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img
+                    src="assets/images/lettuce-wraps.webp"
+                    alt="Firecracker seafood lettuce wraps"
+                    class=""
+                    loading="lazy"
+                    decoding="async" /></a
+                ><button
+                  class="favorite"
+                  type="button"
+                  data-favorite="lettuce-wraps"
+                  aria-pressed="false"
+                  aria-label="Save Firecracker seafood lettuce wraps"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-heart"></use>
+                  </svg>
+                </button>
+                <h3>
+                  <a href="recipe-lettuce-wraps.html"
+                    >Firecracker seafood lettuce wraps</a
+                  >
+                </h3>
+                <div class="recipe-meta">
+                  <span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-timer"></use></svg
+                    >25 Minutes</span
+                  ><span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-cutlery"></use></svg
+                    >Seafood</span
+                  >
+                </div>
+              </article>
+            </div>
+            <div
+              class="col-12 col-sm-6 col-lg-4"
+              data-recipe-card
+              data-recipe-id="noodle-soup"
+              data-category="lunch"
+              data-search="chicken noodle soup with mushrooms noodles lunch g dried noodles g chicken breast, thinly sliced ml chicken stock g mushrooms, sliced small piece ginger, sliced spring onions, chopped tbsp soy sauce tbsp lime juice"
+            >
+              <article class="recipe-card">
+                <a
+                  href="recipe-noodle-soup.html"
+                  class="card-photo"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img
+                    src="assets/images/noodle-soup.webp"
+                    alt="Chicken noodle soup with mushrooms"
+                    class=""
+                    loading="lazy"
+                    decoding="async" /></a
+                ><button
+                  class="favorite"
+                  type="button"
+                  data-favorite="noodle-soup"
+                  aria-pressed="false"
+                  aria-label="Save Chicken noodle soup with mushrooms"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-heart"></use>
+                  </svg>
+                </button>
+                <h3>
+                  <a href="recipe-noodle-soup.html"
+                    >Chicken noodle soup with mushrooms</a
+                  >
+                </h3>
+                <div class="recipe-meta">
+                  <span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-timer"></use></svg
+                    >35 Minutes</span
+                  ><span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-cutlery"></use></svg
+                    >Noodles</span
+                  >
+                </div>
+              </article>
+            </div>
+            <div
+              class="col-12 col-sm-6 col-lg-4"
+              data-recipe-card
+              data-recipe-id="chocolate"
+              data-category="dessert"
+              data-search="simple dark chocolate and oat bites chocolate dessert g dark chocolate g rolled oats g chopped walnuts tsp neutral oil"
+            >
+              <article class="recipe-card">
+                <a
+                  href="recipe-chocolate.html"
+                  class="card-photo"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img
+                    src="assets/images/chocolate.webp"
+                    alt="Simple dark chocolate and oat bites"
+                    class=""
+                    loading="lazy"
+                    decoding="async" /></a
+                ><button
+                  class="favorite"
+                  type="button"
+                  data-favorite="chocolate"
+                  aria-pressed="false"
+                  aria-label="Save Simple dark chocolate and oat bites"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-heart"></use>
+                  </svg>
+                </button>
+                <h3>
+                  <a href="recipe-chocolate.html"
+                    >Simple dark chocolate and oat bites</a
+                  >
+                </h3>
+                <div class="recipe-meta">
+                  <span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-timer"></use></svg
+                    >15 Minutes</span
+                  ><span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#i-cutlery"></use></svg
+                    >Chocolate</span
+                  >
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="empty-state" data-recipes-empty hidden>
+            <h2>No recipes found</h2>
+            <p>
+              Try another search or
+              <button class="text-button" type="button" data-reset-recipes>
+                show all recipes</button
+              >.
+            </p>
+          </div>
+        </section>
+        <section class="newsletter" aria-labelledby="newsletter-title">
+          <h2 id="newsletter-title">Deliciousness to your inbox</h2>
+          <p>
+            Keep your email ready for fresh recipe inspiration, simple kitchen
+            ideas and your next favourite meal.
+          </p>
+          <form class="subscribe-form" data-newsletter>
+            <label class="visually-hidden" for="newsletter-email"
+              >Email address</label
+            ><input
+              id="newsletter-email"
+              type="email"
+              name="email"
+              placeholder="Your email address…"
+              autocomplete="email"
+              maxlength="254"
+              required
+            /><button class="btn btn-dark" type="submit">Subscribe</button>
+          </form>
+          <p class="form-feedback" data-newsletter-status role="status"></p>
+          <img
+            src="assets/images/vegetables.webp"
+            alt=""
+            class="newsletter-veg"
+            loading="lazy"
+            decoding="async"
+          /><img
+            src="assets/images/salad-plate.webp"
+            alt=""
+            class="newsletter-plate"
+            loading="lazy"
+            decoding="async"
+          /><img
+            src="assets/images/herbs.webp"
+            alt=""
+            class="newsletter-herbs"
+            loading="lazy"
+            decoding="async"
+          />
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <a class="brand" href="index.html" aria-label="Foodieland home"
+              >Foodieland<span>.</span></a
+            >
+            <p>
+              Good food, simple recipes and a little inspiration for your
+              everyday kitchen.
+            </p>
+          </div>
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="recipes.html">Recipes</a><a href="blog.html">Blog</a
+            ><a href="contact.html">Contact</a><a href="about.html">About us</a>
+          </nav>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            Foodieland · Design by
+            <a
+              class="credit"
+              href="https://www.flowbase.co/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Flowbase</a
+            >
+          </p>
+          <div class="social-links">
+            <a
+              href="https://www.facebook.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Facebook"
+              ><svg class="icon" aria-hidden="true">
+                <use href="#i-facebook"></use></svg></a
+            ><a
+              href="https://twitter.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Twitter"
+              ><svg class="icon" aria-hidden="true">
+                <use href="#i-twitter"></use></svg></a
+            ><a
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Instagram"
+              ><svg class="icon line" aria-hidden="true">
+                <use href="#i-instagram"></use></svg
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div
+        id="feedbackToast"
+        class="toast"
+        role="status"
+        aria-live="polite"
+        aria-atomic="true"
+      >
+        <div class="d-flex align-items-center">
+          <div class="toast-body" id="feedbackText"></div>
+          <button
+            type="button"
+            class="btn-close me-3 m-auto"
+            data-bs-dismiss="toast"
+            aria-label="Close"
+          ></button>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="shareModal"
+      tabindex="-1"
+      aria-labelledby="shareTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h2 id="shareTitle" class="h4 mb-0">Share this page</h2>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <p>
+              Copy the page link to share it. When opening the project from your
+              computer, send the project ZIP so others can open it too.
+            </p>
+            <label class="visually-hidden" for="shareUrl">Page link</label
+            ><input id="shareUrl" class="share-url" type="text" readonly />
+            <div class="share-actions">
+              <button class="btn btn-dark" type="button" data-copy-link>
+                Copy link</button
+              ><button
+                class="btn btn-outline"
+                type="button"
+                data-bs-dismiss="modal"
+              >
+                Close
+              </button>
+            </div>
+            <p id="copyStatus" class="form-feedback" role="status"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
